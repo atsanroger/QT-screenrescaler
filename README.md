@@ -1,5 +1,7 @@
 # QT-screenrescaler
 
+**繁體中文** | [English](README.en.md) | [日本語](README.ja.md)
+
 有沒有人偶爾覺得，一些GUI在直立式螢幕特別難用? 不是被切掉不給移動
 甚至有時候想縮放看整體還不給看
 
