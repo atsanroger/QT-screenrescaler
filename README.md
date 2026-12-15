@@ -16,6 +16,10 @@
 讓 Qt 6 程式（Nsight Compute、ParaView…）在**直立 / 窄螢幕**上不再被切掉，
 同時主螢幕維持原本的大小的小程式。
 
+![Nsight Compute 在直立螢幕上的前後對照](docs/ncu-before-after.png)
+
+同一份報告、同一台直立螢幕（1080×1920 @150%）：左邊是原本的樣子，右邊是用 QT-screenrescaler 開的。
+
 ## 原理
 
 Qt 6 支援 `QT_SCREEN_SCALE_FACTORS`，可以**每台螢幕各自指定倍數**，

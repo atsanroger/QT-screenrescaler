@@ -16,6 +16,10 @@ So I had Claude make one.
 A small tool that keeps Qt 6 apps (Nsight Compute, ParaView, …) from getting cut off on **portrait / narrow monitors**,
 while your main monitor keeps its usual size.
 
+![Nsight Compute on a portrait monitor, before and after](docs/ncu-before-after.png)
+
+Same report, same portrait monitor (1080×1920 @150%): left is how it normally looks, right is opened with QT-screenrescaler.
+
 ## How it works
 
 Qt 6 supports `QT_SCREEN_SCALE_FACTORS`, which lets you set **a separate scale factor for each monitor**.

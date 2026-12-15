@@ -16,6 +16,10 @@ Claude に、なぜこういう GUI はブラウザみたいに気楽に使え�
 Qt 6 アプリ（Nsight Compute、ParaView など）が**縦置き / 幅の狭いモニター**で切れないようにしつつ、
 メインモニターは元のサイズのまま使える小さなツールです。
 
+![縦置きモニターでの Nsight Compute の比較](docs/ncu-before-after.png)
+
+同じレポート、同じ縦置きモニター（1080×1920 @150%）で、左が通常の表示、右が QT-screenrescaler 経由で開いたものです。
+
 ## 仕組み
 
 Qt 6 は `QT_SCREEN_SCALE_FACTORS` に対応しており、**モニターごとに個別の倍率**を指定できます。
