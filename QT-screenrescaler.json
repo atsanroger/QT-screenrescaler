@@ -1,0 +1,7 @@
+{
+  "default": { "minLogicalWidth": 1080 },
+  "apps": {
+    "ncu-ui.exe":   { "minLogicalWidth": 1080 },
+    "paraview.exe": { "minLogicalWidth": 960 }
+  }
+}
